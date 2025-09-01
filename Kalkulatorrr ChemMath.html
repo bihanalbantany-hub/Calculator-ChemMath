@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kalkulator Matematika Kimia</title>
+  <style>
+    body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; padding: 18px; max-width: 980px; margin: auto; }
+    h1 { margin-top: 0; }
+    .row { display:flex; gap:12px; margin-bottom:12px; align-items:center; flex-wrap:wrap; }
+    label { min-width:120px; }
+    input, select, textarea { padding:8px; border-radius:6px; border:1px solid #ccc; min-width:200px; }
+    button { padding:8px 12px; border-radius:8px; border: none; background:#2563eb; color:white; cursor:pointer; }
+    pre { background:#f6f8fa; padding:12px; border-radius:8px; overflow:auto; }
+    .grid { display:grid; grid-template-columns: 1fr 1fr; gap:16px; }
+    @media (max-width:720px){ .grid{ grid-template-columns:1fr } }
+  </style>
+</head>
+<body>
+  <h1>Kalkulator Matematika & Kimia</h1>
+  <p>Pilih fitur lalu isi input. Hasil tampil di bawah.</p>
+
+  <div class="row">
+    <label for="mode">Mode</label>
+    <select id="mode">
+      <option value="arithmetic">Aritmetika</option>
+      <option value="unit">Konversi Satuan</option>
+      <option value="molarMass">Molar Mass (massa molar)</option>
+      <option value="stoichiometry">Stoikiometri (massa ↔ mol)</option>
+      <option value="idealGas">Gas Ideal (PV = nRT)</option>
+      <option value="matrix">Operasi Matriks / Sistem Linear</option>
+      <option value="balance">Balancer Reaksi Kimia</option>
+    </select>
+  </div>
+
+  <div id="panel"></div>
+
+  <h3>Hasil</h3>
+  <pre id="output">—</pre>
+
+  <script src="script.js"></script>
+</body>
+</html>
